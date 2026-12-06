@@ -1,6 +1,0 @@
-! DyartCorp Basic Configurations
-hostname Core-Switch-1
-vlan 10
-name SERVERS
-vlan 40
-name USERS
