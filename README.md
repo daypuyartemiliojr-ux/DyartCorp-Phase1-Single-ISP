@@ -24,6 +24,7 @@ Designed and simulated a highly available, multi-vendor enterprise network for a
 *   **STP/EtherChannel Bug:** The web-based simulator (PacketSwit.ch) blocked the EtherChannel (`Po1`) due to a visual Spanning Tree bug. This was resolved by configuring a single-cable workaround (`Gi1/0/7`) with `spanning-tree portfast trunk`.
 *   **Wireless CAPWAP Bug:** The AP-2702 sends CAPWAP Discovery Requests to the WLC-1815, but the simulator's engine fails to establish the tunnel. The configuration follows enterprise standards.
 *   **IP Phones/CCTV:** Static IPs were manually assigned as the simulator does not support a full DHCP server or Call Manager.
+*   *   **Wireless Bug Visual Proof:** The screenshot `WLC_AP_Bug_Proof.png` shows the AP-2702 sending CAPWAP Discovery Requests (yellow envelopes) to the WLC-1815. The trunk configuration (VLAN 30) is confirmed correct, but the simulator's engine fails to establish the tunnel, preventing wireless clients from associating.
 
 ## Project Files
 *   **[Topology Diagram](01_Topology_Diagram/DyartCorp_Phase1_Final_Simulation.png)**
