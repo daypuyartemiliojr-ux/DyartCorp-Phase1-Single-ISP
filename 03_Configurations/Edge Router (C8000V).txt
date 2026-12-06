@@ -1,0 +1,11 @@
+enable
+configure terminal
+hostname Edge-Router
+interface GigabitEthernet1
+ ip address 10.0.100.1 255.255.255.252
+ no shutdown
+ exit
+interface GigabitEthernet2
+ ip address 10.0.100.5 255.255.255.252
+ no shutdown
+ exit

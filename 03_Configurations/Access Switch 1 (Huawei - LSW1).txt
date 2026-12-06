@@ -1,0 +1,25 @@
+system-view
+sysname Access-1
+vlan batch 10 20 30 40 50
+quit
+interface Ethernet0/0/1
+ port link-type trunk
+ port trunk allow-pass vlan 10 20 30 40 50
+ port trunk pvid vlan 1
+ quit
+interface Ethernet0/0/2
+ port link-type access
+ port default vlan 40
+ quit
+interface Ethernet0/0/3
+ port link-type access
+ port default vlan 40
+ quit
+interface Ethernet0/0/4
+ port link-type access
+ port default vlan 50
+ quit
+interface Ethernet0/0/5
+ port link-type access
+ port default vlan 20
+ quit

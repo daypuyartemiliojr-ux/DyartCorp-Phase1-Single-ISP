@@ -1,0 +1,55 @@
+enable
+configure terminal
+hostname Dist-2
+ip routing
+vlan 10
+vlan 20
+vlan 30
+vlan 40
+vlan 50
+vlan 99
+exit
+interface vlan 10
+ ip address 10.0.10.2 255.255.255.0
+ no shutdown
+exit
+interface vlan 20
+ ip address 10.0.20.2 255.255.255.0
+ no shutdown
+exit
+interface vlan 40
+ ip address 10.0.40.2 255.255.255.0
+ no shutdown
+exit
+interface vlan 50
+ ip address 10.0.50.2 255.255.255.0
+ no shutdown
+exit
+interface vlan 99
+ ip address 10.0.99.3 255.255.255.0
+ no shutdown
+exit
+interface GigabitEthernet1/0/1
+ no switchport
+ ip address 10.0.100.26 255.255.255.252
+ no shutdown
+exit
+interface GigabitEthernet1/0/4
+ switchport mode trunk
+ switchport trunk allowed vlan 10,20,30,40,50,99
+ spanning-tree portfast trunk
+ no shutdown
+exit
+interface GigabitEthernet1/0/3
+ switchport mode trunk
+ switchport trunk allowed vlan 10,20,30,40,50,99
+ spanning-tree portfast trunk
+ no shutdown
+exit
+interface GigabitEthernet1/0/7
+ switchport mode trunk
+ switchport trunk allowed vlan 10,20,30,40,50,99
+ spanning-tree portfast trunk
+ no shutdown
+exit
+spanning-tree vlan 10,20,30,40,50,99 root secondary

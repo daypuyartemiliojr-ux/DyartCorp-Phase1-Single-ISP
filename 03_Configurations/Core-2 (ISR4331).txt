@@ -1,0 +1,22 @@
+enable
+configure terminal
+hostname Core-2
+interface GigabitEthernet0/0/0
+ ip address 10.0.100.6 255.255.255.252
+ no shutdown
+ exit
+interface GigabitEthernet0
+ ip address 10.0.100.10 255.255.255.252
+ no shutdown
+ exit
+interface GigabitEthernet0/0/1
+ ip address 10.0.100.25 255.255.255.252
+ no shutdown
+ exit
+router ospf 1
+ router-id 2.2.2.2
+ network 10.0.100.4 0.0.0.3 area 0
+ network 10.0.100.8 0.0.0.3 area 0
+ network 10.0.100.24 0.0.0.3 area 0
+ network 10.0.99.0 0.0.0.255 area 0
+ exit
