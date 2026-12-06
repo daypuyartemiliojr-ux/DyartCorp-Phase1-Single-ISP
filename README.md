@@ -31,4 +31,4 @@ Designed and simulated a highly available, multi-vendor enterprise network for a
 *   **[IP Addressing Spreadsheet](02_IP_Addressing/DyartCorp_IP_Subnetting_Final.xlsx)**
 *   **[Device Configurations](03_Configurations)**
 *   **[Testing Screenshots](04_Testing_Screenshots)**
-*   **[Simulator File (.sgm)](05_Simulator_File/1_ISP_FINAL.sgm)**
+*   **[View Simulator Live on PacketSwitch.me](https://www.packetswitch.me)** (Download the `1_ISP_FINAL.sgm` file from the `05_Simulator_File` folder, then upload it to the website to view the live lab).
